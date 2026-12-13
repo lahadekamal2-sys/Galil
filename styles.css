@@ -793,7 +793,8 @@ body.js-actif .reveal.visible {
 }
 
 :root.theme-clair .reseau {
-    opacity: 0.4;
+    opacity: 0.85;
+    filter: brightness(0);
 }
 
 .alignement-icones {
@@ -826,4 +827,8 @@ body.js-actif .reveal.visible {
     justify-items: center;
     padding: 24px;
     text-align: center;
+}
+
+:root.theme-clair .curseur {
+    background: var(--text);
 }
