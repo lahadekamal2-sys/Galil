@@ -786,3 +786,44 @@ body.js-actif .reveal.visible {
     transform: none !important;
   }
 }
+
+/* V4 : finitions */
+:root.theme-clair .terminal {
+    box-shadow: 0 18px 40px -28px rgba(23, 37, 30, 0.35);
+}
+
+:root.theme-clair .reseau {
+    opacity: 0.4;
+}
+
+.alignement-icones {
+    margin-top: 24px;
+}
+
+#contact {
+    padding-bottom: 56px;
+}
+
+.pied {
+    padding: 28px 0 36px;
+}
+
+.pied-ligne {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+}
+
+.pied a {
+    color: inherit;
+}
+
+.page-erreur {
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    padding: 24px;
+    text-align: center;
+}
