@@ -15,9 +15,9 @@ parId('salutation').textContent = (heureActuelle >= 5 && heureActuelle < 18)
 
 const PROMPT = 'galil@portfolio:~$ ';
 const scenario = [
-    { cmd: 'whoami', sortie: ['galil, étudiant en L3, Linux et sécurité'] },
-    { cmd: 'cat stack.txt', sortie: ['bash · linux · postgresql · git'] },
-    { cmd: 'ls Projets/', sortie: ['projet.txt'] }
+    { cmd: 'whoami', sortie: ['galil, étudiant en Licence informatique'] },
+    { cmd: 'cat stack.txt', sortie: ['en cours...'] },
+    { cmd: 'ls Projets/', sortie: ['aucun projet pour le moment'] }
 ];
 
 function pause(ms) {
@@ -316,7 +316,7 @@ if (formulaire && statutForm) {
     formulaire.addEventListener('submit', function (e) {
         e.preventDefault();
         if (Date.now() - dernierEnvoi < 20000) {
-            afficherStatut('Patiente quelques secondes avant de renvoyer un message.', false);
+            afficherStatut('Patientez quelques secondes avant de renvoyer un message.', false);
             return;
         }
         const bouton = formulaire.querySelector('button[type="submit"]');
@@ -346,7 +346,7 @@ if (formulaire && statutForm) {
                     });
             })
             .catch(function () {
-                afficherStatut('Serveur injoignable. Vérifie ta connexion ou réessaie plus tard.', false);
+                afficherStatut('Serveur injoignable. Vérifiez votre connexion ou réessayez plus tard.', false);
             })
             .finally(function () {
                 bouton.disabled = false;
@@ -354,14 +354,17 @@ if (formulaire && statutForm) {
     });
 }
 
-const projetsTitre = parId('titre-projets');
-
-if (projetsTitre && !reduireMouvement) {
+function animerPoints(titre) {
+    if (!titre || reduireMouvement) { return; }
+    const texte = titre.textContent;
     let nbPoints = 0;
     setInterval(function () {
         nbPoints = (nbPoints % 3) + 1;
-        projetsTitre.textContent = 'SOON' + '.'.repeat(nbPoints);
+        titre.textContent = texte + '.'.repeat(nbPoints);
     }, 600);
 }
+
+animerPoints(parId('titre-projets'));
+animerPoints(parId('titre-competences'));
 
 parId('annee').textContent = new Date().getFullYear();
