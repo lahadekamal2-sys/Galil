@@ -16,9 +16,9 @@ parId('salutation').textContent = (heureActuelle >= 5 && heureActuelle < 18)
 const PROMPT = 'galil@portfolio:~$ ';
 const scenario = [
     { cmd: 'whoami', sortie: ['galil'] },
-    { cmd: 'cat apropos.txt', sortie: ['étudiant en informatique'] },
+    { cmd: 'cat apropos.txt', sortie: ['étudiant en Licence informatique'] },
     { cmd: 'cat stack.txt', sortie: ['en cours...'] },
-    { cmd: 'cat projets.txt', sortie: ['SOON...'] }
+    { cmd: 'cat fichier.txt | head', sortie: ['SOON...'] }
 ];
 
 function pause(ms) {
@@ -281,22 +281,8 @@ function appliquerTheme(clair) {
     if (majCouleurReseau) { majCouleurReseau(); }
 }
 
-const themeEnregistre = lireTheme();
-appliquerTheme(themeEnregistre === null
-    ? (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches)
-    : themeEnregistre === 'clair');
-
-if (window.matchMedia) {
-    const preferenceCouleur = window.matchMedia('(prefers-color-scheme: light)');
-    const suivrePreference = function (evenement) {
-        if (lireTheme() === null) { appliquerTheme(evenement.matches); }
-    };
-    if (typeof preferenceCouleur.addEventListener === 'function') {
-        preferenceCouleur.addEventListener('change', suivrePreference);
-    } else if (typeof preferenceCouleur.addListener === 'function') {
-        preferenceCouleur.addListener(suivrePreference);
-    }
-}
+// Mode sombre par défaut ; le mode clair seulement si le visiteur l'a choisi.
+appliquerTheme(lireTheme() === 'clair');
 
 boutonTheme.addEventListener('click', function () {
     const clair = !racine.classList.contains('theme-clair');
