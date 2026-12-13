@@ -15,9 +15,10 @@ parId('salutation').textContent = (heureActuelle >= 5 && heureActuelle < 18)
 
 const PROMPT = 'galil@portfolio:~$ ';
 const scenario = [
-    { cmd: 'whoami', sortie: ['galil, étudiant en Licence informatique'] },
+    { cmd: 'whoami', sortie: ['galil'] },
+    { cmd: 'cat apropos.txt', sortie: ['étudiant en Licence informatique'] },
     { cmd: 'cat stack.txt', sortie: ['en cours...'] },
-    { cmd: 'ls Projets/', sortie: ['aucun projet pour le moment'] }
+    { cmd: 'ls Projets/', sortie: ['SOON...'] }
 ];
 
 function pause(ms) {
