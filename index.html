@@ -1,156 +1,381 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Portfolio de Galil, étudiant en dernière année de Licence en développement informatique. Compétences en cours d'apprentissage.">
-    <meta property="og:title" content="Galil">
-    <meta property="og:description" content="Portfolio de Galil, étudiant en dernière année de Licence en développement informatique. Compétences en cours d'apprentissage.">
+
+    <!-- Référencement -->
+    <meta
+        name="description"
+        content="Galil — Portfolio personnel. Un espace dédié à l'informatique, aux technologies et aux réalisations."
+    >
+    <meta name="theme-color" content="#0b0d12">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Galil — Portfolio">
+    <meta
+        property="og:description"
+        content="Portfolio personnel de Galil."
+    >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://galil.vercel.app/">
     <meta property="og:image" content="https://galil.vercel.app/apercu.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+
+    
     <meta name="twitter:card" content="summary_large_image">
-    <title>Galil</title>
+    <meta name="twitter:title" content="Galil — Portfolio">
+    <meta
+        name="twitter:description"
+        content="Portfolio personnel de Galil."
+    >
+    <meta name="twitter:image" content="https://galil.vercel.app/apercu.png">
+
+    <title>Galil — Portfolio personnel</title>
+
+    
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet"
+    >
+
+    
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
+
 
     <header class="barre">
         <div class="conteneur barre-interieur">
-            <a class="logo" href="#accueil" aria-label="Haut de page">
-                <img src="galil.svg" alt="Logo &lt;/Galil&gt;" width="30" height="30">
+
+            <a
+                class="logo"
+                href="#accueil"
+                aria-label="Galil, accueil"
+            >
+                <img
+                    src="galil.svg"
+                    alt="Logo Galil"
+                    width="30"
+                    height="30"
+                >
             </a>
+
             <nav aria-label="Navigation principale">
                 <a href="#apropos">À propos</a>
-                <a href="#competences">Compétences</a>
-                <a href="#projets">Projets</a>
+                <a href="#presence">Présence</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <button id="bouton-theme" class="bouton-theme" type="button" aria-label="Passer au thème clair">
-                <svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-                <svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+
+            <button
+                id="bouton-theme"
+                class="bouton-theme"
+                type="button"
+                aria-label="Passer au thème clair"
+                title="Changer de thème"
+            >
+                <svg
+                    class="icone-soleil"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                >
+                    <circle cx="12" cy="12" r="5"/>
+                    <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                </svg>
+
+                <svg
+                    class="icone-lune"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                >
+                    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                </svg>
             </button>
+
         </div>
     </header>
 
+    
     <main>
+
+        
         <section id="accueil" class="hero">
-            <canvas id="reseau" class="reseau" aria-hidden="true"></canvas>
+
+            <canvas
+                id="reseau"
+                class="reseau"
+                aria-hidden="true"
+            ></canvas>
+
             <div class="conteneur hero-grille">
+
                 <div class="hero-texte">
-                    <p class="salutation" id="salutation"></p>
+
+                    <p
+                        class="salutation"
+                        id="salutation"
+                    ></p>
+
                     <h1>&lt;/Galil&gt;</h1>
-                    <p class="sous-titre">Dernière année de Licence en développement informatique</p>
+
+                    <p class="sous-titre">
+                        Portfolio personnel
+                    </p>
+
                     <div class="actions">
-                        <a class="btn btn-primary" href="#competences">Voir mes compétences</a>
-                        <a class="btn btn-secondary" href="#contact">Me contacter</a>
+
+                        <a
+                            class="btn btn-primary"
+                            href="#apropos"
+                        >
+                            Découvrir
+                        </a>
+
+                        <a
+                            class="btn btn-secondary"
+                            href="#contact"
+                        >
+                            Me contacter
+                        </a>
+
                     </div>
+
                 </div>
 
-                <figure class="terminal" aria-label="Aperçu du terminal : étudiant en Licence informatique, compétences en cours, projets bientôt">
+                
+                <figure
+                    class="terminal"
+                    aria-label="Terminal décoratif"
+                >
+
                     <div class="terminal-barre" aria-hidden="true">
-                        <span></span><span></span><span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
                         <em>galil@portfolio</em>
                     </div>
+
                     <pre id="terminal" aria-hidden="true"></pre>
+
                 </figure>
+
             </div>
         </section>
 
-        <section id="apropos" class="section reveal">
+        
+        <section
+            id="apropos"
+            class="section reveal"
+        >
+
             <div class="conteneur section-grille">
+
                 <h2>À propos</h2>
+
                 <div class="section-corps">
+
                     <p class="chapeau">
-                        Mes bases ? En construction.
+                        Bienvenue dans mon espace personnel.
                     </p>
+
                     <p>
-                        Mieux vaut tard que jamais : je m'y suis mis.
+                        Ce portfolio est un espace de présentation
+                        autour de l'informatique et des technologies.
                     </p>
+
                     <p>
-                        Le processus est encore en cours...
+                        Il a vocation à évoluer au fil du temps
+                        et à accueillir les contenus que je souhaite partager.
                     </p>
+
                 </div>
+
             </div>
         </section>
 
-        <section id="competences" class="section reveal">
+        
+        <section
+            id="presence"
+            class="section reveal"
+        >
+
             <div class="conteneur section-grille">
-                <h2>Compétences</h2>
+
+                <h2>Présence en ligne</h2>
+
                 <div class="section-corps">
-                    <ul class="liste-projets">
-                        <li class="prochain">
-                            <h3 id="titre-competences">En cours</h3>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
 
-        <section id="projets" class="section reveal">
-            <div class="conteneur section-grille">
-                <h2>Projets</h2>
-                <div class="section-corps">
-                    <ul class="liste-projets">
-                        <li class="prochain">
-                            <h3 id="titre-projets">SOON</h3>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section reveal">
-            <div class="conteneur section-grille">
-                <h2>Contact</h2>
-                <div class="section-corps">
-                    <p class="chapeau">Vous pouvez m'écrire directement.</p>
-
-                    <form action="https://formspree.io/f/xzedwbbw" method="POST" class="formulaire">
-                        <label for="nom">Nom</label>
-                        <input id="nom" name="nom" type="text" maxlength="80" autocomplete="name" required>
-
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" maxlength="120" autocomplete="email" required>
-
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" maxlength="2000" required></textarea>
-
-                        <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
-                        <div class="champ-piege" aria-hidden="true">
-                            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-                        </div>
-
-                        <button type="submit" class="btn btn-primary">Envoyer</button>
-                        <p id="statut-form" class="statut-form" role="status" aria-live="polite"></p>
-                    </form>
+                    <p class="chapeau">
+                        Retrouvez-moi sur ces plateformes.
+                    </p>
 
                     <div class="alignement-icones">
-                        <a href="https://github.com/lahadekamal2-sys" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+
+                        <a
+                            href="https://github.com/lahadekamal2-sys"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Consulter mon profil GitHub"
+                            title="GitHub"
+                        >
+                            <svg
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/lahady-dine-k-626696315" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1-.001 5.001A2.5 2.5 0 0 1 4.98 3.5zM3 9.5h4V21H3V9.5zM9.5 9.5h3.8v1.6h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4V9.5z"/></svg>
+
+                        <a
+                            href="https://www.linkedin.com/in/lahady-dine-k-626696315"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Consulter mon profil LinkedIn"
+                            title="LinkedIn"
+                        >
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path d="M4.98 3.5a2.5 2.5 0 1 1-.001 5.001A2.5 2.5 0 0 1 4.98 3.5zM3 9.5h4V21H3V9.5zM9.5 9.5h3.8v1.6h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4V9.5z"/>
+                            </svg>
                         </a>
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
+
+        
+        <section
+            id="contact"
+            class="section reveal"
+        >
+
+            <div class="conteneur section-grille">
+
+                <h2>Contact</h2>
+
+                <div class="section-corps">
+
+                    <p class="chapeau">
+                        Une question ou un message ?
+                        Vous pouvez me contacter directement.
+                    </p>
+
+                    <form
+                        action="https://formspree.io/f/xzedwbbw"
+                        method="POST"
+                        class="formulaire"
+                    >
+
+                        <label for="nom">Nom</label>
+
+                        <input
+                            id="nom"
+                            name="nom"
+                            type="text"
+                            maxlength="80"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <label for="email">Adresse e-mail</label>
+
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            maxlength="120"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            maxlength="2000"
+                            required
+                        ></textarea>
+
+                        <input
+                            type="hidden"
+                            name="_subject"
+                            value="Nouveau message depuis le portfolio Galil"
+                        >
+
+                        
+                        <div
+                            class="champ-piege"
+                            aria-hidden="true"
+                        >
+                            <input
+                                type="text"
+                                name="_gotcha"
+                                tabindex="-1"
+                                autocomplete="off"
+                            >
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary"
+                        >
+                            Envoyer
+                        </button>
+
+                        <p
+                            id="statut-form"
+                            class="statut-form"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
+    
     <footer class="pied">
+
         <div class="conteneur pied-ligne">
-            <p>&copy; <span id="annee">2026</span> &lt;/Galil&gt; · <small>V4</small></p>
-            <a href="#accueil">Retour en haut</a>
+
+            <p>
+                &copy;
+                <span id="annee">2026</span>
+                &lt;/Galil&gt;
+            </p>
+
+            <a href="#accueil">
+                Retour en haut
+            </a>
+
         </div>
+
     </footer>
 
 </body>
